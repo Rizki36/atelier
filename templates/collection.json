@@ -15,7 +15,7 @@
         "products_per_page": 12,
         "show_filters": false,
         "enable_color_swatches": true,
-        "show_sort": true,
+        "show_sort": false,
         "show_count": false
       }
     }

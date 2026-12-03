@@ -11,7 +11,13 @@
   "sections": {
     "main": {
       "type": "collection",
-      "settings": {}
+      "settings": {
+        "products_per_page": 12,
+        "show_filters": false,
+        "enable_color_swatches": true,
+        "show_sort": true,
+        "show_count": false
+      }
     }
   },
   "order": [
